@@ -1,0 +1,3 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.khaled.transitions'; compileSdk 36
+ defaultConfig { applicationId 'com.khaled.transitions'; minSdk 24; targetSdk 36; versionCode 1; versionName '1.0' } }

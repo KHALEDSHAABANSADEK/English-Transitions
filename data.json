@@ -1,0 +1,642 @@
+[
+  {
+    "id": "tr-1",
+    "chunk": "Moving on to",
+    "ar": "ننتقل إلى",
+    "example": "Moving on to the next point, let's review delivery performance.",
+    "example_ar": "ننتقل للنقطة التالية، خلينا نراجع أداء التسليم.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-2",
+    "chunk": "That brings me to",
+    "ar": "وده يخليني أتكلم عن",
+    "example": "That brings me to our next priority.",
+    "example_ar": "وده يخليني أتكلم عن أولويتنا التالية.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-3",
+    "chunk": "Speaking of which",
+    "ar": "وبمناسبة الكلام عن ده",
+    "example": "Speaking of which, have we confirmed the carrier?",
+    "example_ar": "وبمناسبة الكلام عن ده، هل أكدنا مع شركة النقل؟",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-4",
+    "chunk": "On a related note",
+    "ar": "وفي نقطة مرتبطة بالموضوع",
+    "example": "On a related note, the new schedule starts Monday.",
+    "example_ar": "وفي نقطة مرتبطة بالموضوع، الجدول الجديد يبدأ يوم الاثنين.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-5",
+    "chunk": "Before we move on",
+    "ar": "قبل ما ننتقل",
+    "example": "Before we move on, does anyone have questions?",
+    "example_ar": "قبل ما ننتقل، حد عنده أسئلة؟",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-6",
+    "chunk": "Let's turn to",
+    "ar": "خلينا ننتقل إلى",
+    "example": "Let's turn to the cost analysis.",
+    "example_ar": "خلينا ننتقل لتحليل التكاليف.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-7",
+    "chunk": "To start with",
+    "ar": "في البداية",
+    "example": "To start with, we need clear objectives.",
+    "example_ar": "في البداية، محتاجين أهداف واضحة.",
+    "category": "Sequence"
+  },
+  {
+    "id": "tr-8",
+    "chunk": "First of all",
+    "ar": "أول حاجة",
+    "example": "First of all, let's agree on the timeline.",
+    "example_ar": "أول حاجة، خلينا نتفق على الجدول الزمني.",
+    "category": "Sequence"
+  },
+  {
+    "id": "tr-9",
+    "chunk": "The next step is",
+    "ar": "الخطوة التالية هي",
+    "example": "The next step is to contact the supplier.",
+    "example_ar": "الخطوة التالية هي التواصل مع المورد.",
+    "category": "Sequence"
+  },
+  {
+    "id": "tr-10",
+    "chunk": "After that",
+    "ar": "بعد كده",
+    "example": "After that, we'll share the updated report.",
+    "example_ar": "بعد كده، هنبعت التقرير المحدّث.",
+    "category": "Sequence"
+  },
+  {
+    "id": "tr-11",
+    "chunk": "In the meantime",
+    "ar": "في الوقت ده",
+    "example": "In the meantime, please monitor the shipments.",
+    "example_ar": "في الوقت ده، من فضلك تابع الشحنات.",
+    "category": "Sequence"
+  },
+  {
+    "id": "tr-12",
+    "chunk": "Finally",
+    "ar": "وأخيرًا",
+    "example": "Finally, let's confirm who owns each action.",
+    "example_ar": "وأخيرًا، خلينا نحدد المسؤول عن كل إجراء.",
+    "category": "Sequence"
+  },
+  {
+    "id": "tr-13",
+    "chunk": "In addition",
+    "ar": "بالإضافة إلى ذلك",
+    "example": "In addition, we need a backup plan.",
+    "example_ar": "بالإضافة لكده، محتاجين خطة بديلة.",
+    "category": "Addition"
+  },
+  {
+    "id": "tr-14",
+    "chunk": "On top of that",
+    "ar": "وفوق ده كله",
+    "example": "On top of that, fuel costs have increased.",
+    "example_ar": "وفوق ده كله، تكاليف الوقود زادت.",
+    "category": "Addition"
+  },
+  {
+    "id": "tr-15",
+    "chunk": "What's more",
+    "ar": "وكمان",
+    "example": "What's more, the customer needs daily updates.",
+    "example_ar": "وكمان العميل محتاج تحديثات يومية.",
+    "category": "Addition"
+  },
+  {
+    "id": "tr-16",
+    "chunk": "Not only that",
+    "ar": "ومش بس كده",
+    "example": "Not only that, we also improved delivery accuracy.",
+    "example_ar": "ومش بس كده، إحنا كمان حسّنا دقة التسليم.",
+    "category": "Addition"
+  },
+  {
+    "id": "tr-17",
+    "chunk": "For example",
+    "ar": "على سبيل المثال",
+    "example": "For example, we can automate the daily report.",
+    "example_ar": "على سبيل المثال، نقدر نعمل التقرير اليومي تلقائيًا.",
+    "category": "Example"
+  },
+  {
+    "id": "tr-18",
+    "chunk": "For instance",
+    "ar": "مثلًا",
+    "example": "For instance, one carrier missed the pickup window.",
+    "example_ar": "مثلًا، إحدى شركات النقل فاتتها فترة الاستلام.",
+    "category": "Example"
+  },
+  {
+    "id": "tr-19",
+    "chunk": "To illustrate",
+    "ar": "علشان أوضح",
+    "example": "To illustrate, let's look at yesterday's data.",
+    "example_ar": "علشان أوضح، خلينا نبص على بيانات امبارح.",
+    "category": "Example"
+  },
+  {
+    "id": "tr-20",
+    "chunk": "In other words",
+    "ar": "بمعنى تاني",
+    "example": "In other words, we need to act sooner.",
+    "example_ar": "بمعنى تاني، محتاجين نتحرك بدري.",
+    "category": "Clarification"
+  },
+  {
+    "id": "tr-21",
+    "chunk": "What I mean is",
+    "ar": "اللي أقصده هو",
+    "example": "What I mean is that the process needs simplifying.",
+    "example_ar": "اللي أقصده إن العملية محتاجة تتبسط.",
+    "category": "Clarification"
+  },
+  {
+    "id": "tr-22",
+    "chunk": "To put it simply",
+    "ar": "ببساطة",
+    "example": "To put it simply, demand is higher than capacity.",
+    "example_ar": "ببساطة، الطلب أعلى من الطاقة المتاحة.",
+    "category": "Clarification"
+  },
+  {
+    "id": "tr-23",
+    "chunk": "Let me clarify",
+    "ar": "خليني أوضح",
+    "example": "Let me clarify the difference between the two KPIs.",
+    "example_ar": "خليني أوضح الفرق بين مؤشري الأداء.",
+    "category": "Clarification"
+  },
+  {
+    "id": "tr-24",
+    "chunk": "However",
+    "ar": "لكن",
+    "example": "However, we still have some open issues.",
+    "example_ar": "لكن لسه عندنا شوية مشاكل مفتوحة.",
+    "category": "Contrast"
+  },
+  {
+    "id": "tr-25",
+    "chunk": "On the other hand",
+    "ar": "من ناحية تانية",
+    "example": "On the other hand, the second option is cheaper.",
+    "example_ar": "من ناحية تانية، الاختيار التاني أرخص.",
+    "category": "Contrast"
+  },
+  {
+    "id": "tr-26",
+    "chunk": "Having said that",
+    "ar": "ومع ذلك",
+    "example": "Having said that, the team has made good progress.",
+    "example_ar": "ومع ذلك، الفريق حقق تقدم كويس.",
+    "category": "Contrast"
+  },
+  {
+    "id": "tr-27",
+    "chunk": "Even so",
+    "ar": "رغم كده",
+    "example": "Even so, we should double-check the figures.",
+    "example_ar": "رغم كده، لازم نراجع الأرقام تاني.",
+    "category": "Contrast"
+  },
+  {
+    "id": "tr-28",
+    "chunk": "That said",
+    "ar": "مع ذلك",
+    "example": "That said, we cannot ignore the delivery risk.",
+    "example_ar": "مع ذلك، مينفعش نتجاهل مخاطر التسليم.",
+    "category": "Contrast"
+  },
+  {
+    "id": "tr-29",
+    "chunk": "Whereas",
+    "ar": "بينما",
+    "example": "The first route is shorter, whereas the second is safer.",
+    "example_ar": "الطريق الأول أقصر، بينما التاني أكثر أمانًا.",
+    "category": "Contrast"
+  },
+  {
+    "id": "tr-30",
+    "chunk": "Because of this",
+    "ar": "وعلشان كده",
+    "example": "Because of this, we changed the delivery plan.",
+    "example_ar": "وعلشان كده، غيرنا خطة التسليم.",
+    "category": "Cause & Effect"
+  },
+  {
+    "id": "tr-31",
+    "chunk": "As a result",
+    "ar": "ونتيجة لكده",
+    "example": "As a result, our service level improved.",
+    "example_ar": "ونتيجة لكده، مستوى الخدمة اتحسن.",
+    "category": "Cause & Effect"
+  },
+  {
+    "id": "tr-32",
+    "chunk": "Therefore",
+    "ar": "وبالتالي",
+    "example": "Therefore, we need approval before proceeding.",
+    "example_ar": "وبالتالي، محتاجين موافقة قبل ما نكمل.",
+    "category": "Cause & Effect"
+  },
+  {
+    "id": "tr-33",
+    "chunk": "This means that",
+    "ar": "وده معناه إن",
+    "example": "This means that the shipment will arrive tomorrow.",
+    "example_ar": "وده معناه إن الشحنة هتوصل بكرة.",
+    "category": "Cause & Effect"
+  },
+  {
+    "id": "tr-34",
+    "chunk": "Consequently",
+    "ar": "ونتيجة لذلك",
+    "example": "Consequently, we had to revise the forecast.",
+    "example_ar": "ونتيجة لذلك، اضطرينا نراجع التوقعات.",
+    "category": "Cause & Effect"
+  },
+  {
+    "id": "tr-35",
+    "chunk": "If that's the case",
+    "ar": "لو ده الوضع",
+    "example": "If that's the case, let's escalate the issue.",
+    "example_ar": "لو ده الوضع، خلينا نصعّد المشكلة.",
+    "category": "Condition"
+  },
+  {
+    "id": "tr-36",
+    "chunk": "Otherwise",
+    "ar": "وإلا",
+    "example": "We need to confirm today; otherwise, the shipment may be delayed.",
+    "example_ar": "لازم نأكد النهارده، وإلا الشحنة ممكن تتأخر.",
+    "category": "Condition"
+  },
+  {
+    "id": "tr-37",
+    "chunk": "As long as",
+    "ar": "طالما",
+    "example": "We can proceed as long as the data is accurate.",
+    "example_ar": "نقدر نكمل طالما البيانات دقيقة.",
+    "category": "Condition"
+  },
+  {
+    "id": "tr-38",
+    "chunk": "In that case",
+    "ar": "في الحالة دي",
+    "example": "In that case, let's adjust the schedule.",
+    "example_ar": "في الحالة دي، خلينا نعدل الجدول.",
+    "category": "Condition"
+  },
+  {
+    "id": "tr-39",
+    "chunk": "From my perspective",
+    "ar": "من وجهة نظري",
+    "example": "From my perspective, this option is more practical.",
+    "example_ar": "من وجهة نظري، الاختيار ده عملي أكتر.",
+    "category": "Opinion"
+  },
+  {
+    "id": "tr-40",
+    "chunk": "In my view",
+    "ar": "في رأيي",
+    "example": "In my view, we should prioritize urgent orders.",
+    "example_ar": "في رأيي، لازم ندي الأولوية للطلبات العاجلة.",
+    "category": "Opinion"
+  },
+  {
+    "id": "tr-41",
+    "chunk": "As far as I'm concerned",
+    "ar": "بالنسبة لي",
+    "example": "As far as I'm concerned, quality comes first.",
+    "example_ar": "بالنسبة لي، الجودة أولًا.",
+    "category": "Opinion"
+  },
+  {
+    "id": "tr-42",
+    "chunk": "I see your point, but",
+    "ar": "فاهم وجهة نظرك، لكن",
+    "example": "I see your point, but we need more evidence.",
+    "example_ar": "فاهم وجهة نظرك، لكن محتاجين أدلة أكتر.",
+    "category": "Discussion"
+  },
+  {
+    "id": "tr-43",
+    "chunk": "I agree up to a point",
+    "ar": "أنا متفق جزئيًا",
+    "example": "I agree up to a point, but the cost is still high.",
+    "example_ar": "أنا متفق جزئيًا، لكن التكلفة لسه عالية.",
+    "category": "Discussion"
+  },
+  {
+    "id": "tr-44",
+    "chunk": "Building on that",
+    "ar": "وبناءً على الكلام ده",
+    "example": "Building on that, we could test a smaller pilot.",
+    "example_ar": "وبناءً على الكلام ده، ممكن نجرب مشروع تجريبي أصغر.",
+    "category": "Discussion"
+  },
+  {
+    "id": "tr-45",
+    "chunk": "To be fair",
+    "ar": "وللإنصاف",
+    "example": "To be fair, the team had very little time.",
+    "example_ar": "وللإنصاف، الفريق كان عنده وقت قليل جدًا.",
+    "category": "Discussion"
+  },
+  {
+    "id": "tr-46",
+    "chunk": "The key point is",
+    "ar": "النقطة الأساسية هي",
+    "example": "The key point is that we need reliable data.",
+    "example_ar": "النقطة الأساسية إننا محتاجين بيانات موثوقة.",
+    "category": "Emphasis"
+  },
+  {
+    "id": "tr-47",
+    "chunk": "More importantly",
+    "ar": "والأهم من كده",
+    "example": "More importantly, we must protect customer service.",
+    "example_ar": "والأهم من كده، لازم نحافظ على خدمة العملاء.",
+    "category": "Emphasis"
+  },
+  {
+    "id": "tr-48",
+    "chunk": "Above all",
+    "ar": "قبل أي حاجة",
+    "example": "Above all, safety must come first.",
+    "example_ar": "قبل أي حاجة، السلامة لازم تكون الأولوية.",
+    "category": "Emphasis"
+  },
+  {
+    "id": "tr-49",
+    "chunk": "It's worth noting that",
+    "ar": "جدير بالذكر إن",
+    "example": "It's worth noting that volumes increased this week.",
+    "example_ar": "جدير بالذكر إن الأحجام زادت الأسبوع ده.",
+    "category": "Emphasis"
+  },
+  {
+    "id": "tr-50",
+    "chunk": "To sum up",
+    "ar": "باختصار",
+    "example": "To sum up, we have three actions to complete.",
+    "example_ar": "باختصار، عندنا ثلاث إجراءات لازم نخلصها.",
+    "category": "Conclusion"
+  },
+  {
+    "id": "tr-51",
+    "chunk": "In short",
+    "ar": "باختصار",
+    "example": "In short, the plan is working.",
+    "example_ar": "باختصار، الخطة ماشية كويس.",
+    "category": "Conclusion"
+  },
+  {
+    "id": "tr-52",
+    "chunk": "All things considered",
+    "ar": "بعد ما ناخد كل حاجة في الاعتبار",
+    "example": "All things considered, this is our best option.",
+    "example_ar": "بعد ما ناخد كل حاجة في الاعتبار، ده أفضل اختيار.",
+    "category": "Conclusion"
+  },
+  {
+    "id": "tr-53",
+    "chunk": "The bottom line is",
+    "ar": "الخلاصة هي",
+    "example": "The bottom line is that we need faster decisions.",
+    "example_ar": "الخلاصة إننا محتاجين قرارات أسرع.",
+    "category": "Conclusion"
+  },
+  {
+    "id": "tr-54",
+    "chunk": "Before we wrap up",
+    "ar": "قبل ما ننهي",
+    "example": "Before we wrap up, let's confirm the deadlines.",
+    "example_ar": "قبل ما ننهي، خلينا نأكد المواعيد النهائية.",
+    "category": "Conclusion"
+  },
+  {
+    "id": "tr-55",
+    "chunk": "Looking ahead",
+    "ar": "وبالنظر لقدام",
+    "example": "Looking ahead, we'll focus on process automation.",
+    "example_ar": "وبالنظر لقدام، هنركز على أتمتة العمليات.",
+    "category": "Future"
+  },
+  {
+    "id": "tr-56",
+    "chunk": "Going forward",
+    "ar": "من دلوقتي وطالع",
+    "example": "Going forward, we'll review these KPIs weekly.",
+    "example_ar": "من دلوقتي وطالع، هنراجع المؤشرات دي أسبوعيًا.",
+    "category": "Future"
+  },
+  {
+    "id": "tr-57",
+    "chunk": "As a next step",
+    "ar": "كخطوة تالية",
+    "example": "As a next step, I'll share the action tracker.",
+    "example_ar": "كخطوة تالية، هشارك سجل متابعة الإجراءات.",
+    "category": "Future"
+  },
+  {
+    "id": "tr-58",
+    "chunk": "For now",
+    "ar": "في الوقت الحالي",
+    "example": "For now, let's use the existing process.",
+    "example_ar": "في الوقت الحالي، خلينا نستخدم العملية الحالية.",
+    "category": "Time"
+  },
+  {
+    "id": "tr-59",
+    "chunk": "At the same time",
+    "ar": "وفي نفس الوقت",
+    "example": "At the same time, we need to control costs.",
+    "example_ar": "وفي نفس الوقت، لازم نتحكم في التكاليف.",
+    "category": "Time"
+  },
+  {
+    "id": "tr-60",
+    "chunk": "Meanwhile",
+    "ar": "وفي أثناء ده",
+    "example": "Meanwhile, the warehouse team will prepare the orders.",
+    "example_ar": "وفي أثناء ده، فريق المخزن هيجهز الطلبات.",
+    "category": "Time"
+  },
+  {
+    "id": "tr-61",
+    "chunk": "To be more specific",
+    "ar": "بشكل أدق",
+    "example": "To be more specific, we need two additional trucks.",
+    "example_ar": "بشكل أدق، محتاجين عربيتين نقل إضافيتين.",
+    "category": "Clarification"
+  },
+  {
+    "id": "tr-62",
+    "chunk": "That reminds me",
+    "ar": "ده فكرني بـ",
+    "example": "That reminds me, we still need the carrier's confirmation.",
+    "example_ar": "ده فكرني إننا لسه محتاجين تأكيد شركة النقل.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-63",
+    "chunk": "Let's get back to",
+    "ar": "خلينا نرجع لـ",
+    "example": "Let's get back to the original question.",
+    "example_ar": "خلينا نرجع للسؤال الأصلي.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-64",
+    "chunk": "As I was saying",
+    "ar": "زي ما كنت بقول",
+    "example": "As I was saying, the delay started at the warehouse.",
+    "example_ar": "زي ما كنت بقول، التأخير بدأ من المخزن.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-65",
+    "chunk": "By the way",
+    "ar": "على فكرة",
+    "example": "By the way, the new dashboard is ready.",
+    "example_ar": "على فكرة، لوحة المتابعة الجديدة جاهزة.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-66",
+    "chunk": "In contrast",
+    "ar": "على العكس",
+    "example": "In contrast, the northern route performed well.",
+    "example_ar": "على العكس، الطريق الشمالي كان أداؤه كويس.",
+    "category": "Contrast"
+  },
+  {
+    "id": "tr-67",
+    "chunk": "Despite that",
+    "ar": "بالرغم من ده",
+    "example": "Despite that, we met the customer deadline.",
+    "example_ar": "بالرغم من ده، التزمنا بموعد العميل.",
+    "category": "Contrast"
+  },
+  {
+    "id": "tr-68",
+    "chunk": "For that reason",
+    "ar": "للسبب ده",
+    "example": "For that reason, we're changing the process.",
+    "example_ar": "للسبب ده، هنغير العملية.",
+    "category": "Cause & Effect"
+  },
+  {
+    "id": "tr-69",
+    "chunk": "In practice",
+    "ar": "عمليًا",
+    "example": "In practice, this approach takes more time.",
+    "example_ar": "عمليًا، الطريقة دي بتاخد وقت أكتر.",
+    "category": "Clarification"
+  },
+  {
+    "id": "tr-70",
+    "chunk": "In fact",
+    "ar": "في الحقيقة",
+    "example": "In fact, the issue started last month.",
+    "example_ar": "في الحقيقة، المشكلة بدأت الشهر اللي فات.",
+    "category": "Emphasis"
+  },
+  {
+    "id": "tr-71",
+    "chunk": "To put it another way",
+    "ar": "بصياغة تانية",
+    "example": "To put it another way, we're doing more with less.",
+    "example_ar": "بصياغة تانية، إحنا بننجز أكتر بموارد أقل.",
+    "category": "Clarification"
+  },
+  {
+    "id": "tr-72",
+    "chunk": "In the long run",
+    "ar": "على المدى الطويل",
+    "example": "In the long run, automation will reduce errors.",
+    "example_ar": "على المدى الطويل، الأتمتة هتقلل الأخطاء.",
+    "category": "Time"
+  },
+  {
+    "id": "tr-73",
+    "chunk": "In the short term",
+    "ar": "على المدى القصير",
+    "example": "In the short term, we'll need manual checks.",
+    "example_ar": "على المدى القصير، هنحتاج مراجعات يدوية.",
+    "category": "Time"
+  },
+  {
+    "id": "tr-74",
+    "chunk": "With that in mind",
+    "ar": "ومع وضع ده في الاعتبار",
+    "example": "With that in mind, let's update the plan.",
+    "example_ar": "ومع وضع ده في الاعتبار، خلينا نحدّث الخطة.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-75",
+    "chunk": "To follow up on that",
+    "ar": "واستكمالًا للنقطة دي",
+    "example": "To follow up on that, I contacted the supplier.",
+    "example_ar": "واستكمالًا للنقطة دي، تواصلت مع المورد.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-76",
+    "chunk": "As we discussed earlier",
+    "ar": "زي ما اتكلمنا قبل كده",
+    "example": "As we discussed earlier, the deadline is Friday.",
+    "example_ar": "زي ما اتكلمنا قبل كده، الموعد النهائي الجمعة.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-77",
+    "chunk": "If I may add",
+    "ar": "لو تسمحوا أضيف",
+    "example": "If I may add, we should include the plant team.",
+    "example_ar": "لو تسمحوا أضيف، لازم نشرك فريق المصنع.",
+    "category": "Discussion"
+  },
+  {
+    "id": "tr-78",
+    "chunk": "Let me build on that",
+    "ar": "خليني أكمل على النقطة دي",
+    "example": "Let me build on that with a practical example.",
+    "example_ar": "خليني أكمل على النقطة دي بمثال عملي.",
+    "category": "Discussion"
+  },
+  {
+    "id": "tr-79",
+    "chunk": "Before I forget",
+    "ar": "قبل ما أنسى",
+    "example": "Before I forget, please send the revised file.",
+    "example_ar": "قبل ما أنسى، من فضلك ابعت الملف المعدل.",
+    "category": "Transition"
+  },
+  {
+    "id": "tr-80",
+    "chunk": "To close the loop",
+    "ar": "علشان نقفل الموضوع",
+    "example": "To close the loop, I'll send everyone a summary.",
+    "example_ar": "علشان نقفل الموضوع، هبعت ملخص للجميع.",
+    "category": "Conclusion"
+  }
+]
